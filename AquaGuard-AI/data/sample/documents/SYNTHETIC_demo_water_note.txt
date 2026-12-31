@@ -1,0 +1,5 @@
+SYNTHETIC DEMONSTRATION DOCUMENT. It is not an official report.
+In Example State, groundwater depletion in Example Area 4 is linked in this note to heavy irrigation extraction from borewells and weak monsoon recharge. Water levels below 20 mbgl were noted in some wells during 2023.
+Recommended conservation measures include check dams, percolation tanks and rainwater harvesting to improve aquifer recharge.
+Farmers are encouraged to adopt drip irrigation and to grow crops that need less water during drought years.
+Village water budgeting and regular piezometer monitoring help communities track the water table after each monsoon.

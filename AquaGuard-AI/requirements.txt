@@ -1,0 +1,32 @@
+pandas>=2.2,<3
+numpy>=1.26,<3
+openpyxl>=3.1
+xlrd>=2.0
+pydantic>=2.7,<3
+python-dotenv>=1.0
+pytest>=8
+# EDA and ML (modelling)
+pyarrow
+matplotlib
+seaborn
+plotly
+scikit-learn>=1.5
+xgboost>=2.1
+shap>=0.46
+joblib
+torch>=2.4
+# NLP
+pymupdf
+python-docx
+spacy>=3.8,<3.9
+transformers>=4.44,<5
+# RAG and GenAI
+sentence-transformers>=3,<6
+faiss-cpu
+langchain>=0.3
+langchain-text-splitters
+google-genai
+# Agents and app
+langgraph>=0.2
+streamlit>=1.40
+reportlab
